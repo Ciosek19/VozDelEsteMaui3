@@ -8,4 +8,11 @@ public partial class MenuUsuarioModal : ContentPage
 	{
 		InitializeComponent();
 	}
+
+    private void OnSwitchToggled(object sender, ToggledEventArgs e)
+    {
+		if (Application.Current.UserAppTheme == AppTheme.Dark) Application.Current.UserAppTheme = AppTheme.Light;
+
+		else Application.Current.UserAppTheme = AppTheme.Dark;
+    }
 }

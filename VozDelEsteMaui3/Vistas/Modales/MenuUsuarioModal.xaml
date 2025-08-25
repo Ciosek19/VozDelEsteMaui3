@@ -13,12 +13,11 @@
 
       <!-- Ventana modal centrada -->
       <Border
-         BackgroundColor="White"
          StrokeShape="RoundRectangle 12"
          Padding="20"
          WidthRequest="250"
          AbsoluteLayout.LayoutBounds="0.5,0.5,AutoSize,AutoSize"
-         AbsoluteLayout.LayoutFlags="PositionProportional">
+         AbsoluteLayout.LayoutFlags="PositionProportional" >
 
          <VerticalStackLayout Spacing="16">
             <Button Text="Información personal"
@@ -27,13 +26,14 @@
                         Command="{Binding AbrirAjustesCommand}" />
             <Button Text="Cerrar sesión"
                         Command="{Binding CerrarSesionCommand}" />
-         </VerticalStackLayout>
+                <Switch Toggled="OnSwitchToggled"></Switch>
+        </VerticalStackLayout>
       </Border>
-
+        
       <!-- Botón de cierre flotante -->
       <Button Text="✕"           
-                BackgroundColor="#fff"
-                TextColor="{StaticResource ColorSecundario}"
+                BackgroundColor="{StaticResource GrisNoche}"
+                TextColor="{StaticResource ColorPrimario}"
                 FontSize="16"
                CornerRadius="32"
                 WidthRequest="32"
@@ -44,7 +44,7 @@
               >
          <Button.TranslationX>125</Button.TranslationX>
          <!-- mitad fuera -->
-         <Button.TranslationY>-100</Button.TranslationY>
+         <Button.TranslationY>-120</Button.TranslationY>
          <!-- mitad arriba -->
       </Button>
 

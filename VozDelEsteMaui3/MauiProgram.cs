@@ -38,6 +38,8 @@ namespace VozDelEsteMaui3
          builder.Services.AddTransient<PatrocinadorViewModel>();
          builder.Services.AddTransient<AgregarPatrocinadorViewModel>();
          builder.Services.AddTransient<EditarPatrocinadorViewModel>();
+         builder.Services.AddTransient<NoticiaViewModel>();
+         builder.Services.AddTransient<PeliculaViewModel>();
 
          // Vistas
          builder.Services.AddTransient<Login>();
@@ -62,6 +64,8 @@ namespace VozDelEsteMaui3
          builder.Services.AddSingleton<ISesionServicio,SesionServicio>();
          builder.Services.AddSingleton<IClimaServicio,ClimaServicio>();
          builder.Services.AddSingleton<ICotizacionServicio,CotizacionServicio>();
+         builder.Services.AddSingleton<INoticiaServicio,NoticiaServicio>();
+         builder.Services.AddSingleton<IPeliculaServicio,PeliculaServicio>();
 
          // Orquestadores
          builder.Services.AddTransient<OrquestadorClima>();

@@ -14,7 +14,7 @@ namespace VozDelEsteMaui3
             InitializeComponent();
             _sesionServicio = sesionServicio;
             _serviceProvider = serviceProvider;
-
+            Application.Current.UserAppTheme = AppTheme.Dark;
         }
 
         protected override Window CreateWindow(IActivationState activationState)

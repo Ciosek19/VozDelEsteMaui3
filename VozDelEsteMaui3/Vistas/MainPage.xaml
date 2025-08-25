@@ -6,26 +6,26 @@
              x:DataType="vm:MainPageViewModel"
              Title="">
     <Grid RowDefinitions="Auto,*"
-   Padding="30,10,30,10"
-   RowSpacing="20">
+    Padding="30,10,30,10"
+    RowSpacing="20">
 
         <HorizontalStackLayout Grid.Row="0"
       HorizontalOptions="Start"
       VerticalOptions="Start"
       Spacing="16">
             <Border WidthRequest="62"
-         HeightRequest="62"
-         StrokeShape="Ellipse"
-         VerticalOptions="Center"
-         HorizontalOptions="Center"
-                 StrokeThickness="0">
+            HeightRequest="62"
+            StrokeShape="Ellipse"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            StrokeThickness="0">
                 <Image Source="{Binding UsuarioActual.FotoUrl}"
             Aspect="AspectFill"
             BackgroundColor="{StaticResource GrisMedio}" />
             </Border>
             <Label Text="{Binding UsuarioActual.Alias}"
          FontSize="24"
-                TextColor="{StaticResource GrisMedio}"
+                TextColor="{StaticResource ColorPrimarioOscuro}"
          VerticalOptions="Center" />
         </HorizontalStackLayout>
         <HorizontalStackLayout Grid.Row="0"
@@ -56,22 +56,22 @@
                     
                     <Grid>
                         <Image Source="clima.jpg"
-                  Aspect="AspectFill"
-                  HorizontalOptions="Fill"
-                  VerticalOptions="Fill" />
+                        Aspect="AspectFill"
+                        HorizontalOptions="Fill"
+                        VerticalOptions="Fill" />
 
                         <BoxView BackgroundColor="#50000000"
-                  HorizontalOptions="Fill"
-                  VerticalOptions="Fill" />
+                        HorizontalOptions="Fill"
+                        VerticalOptions="Fill" />
 
                         <Label Text="Clima"
-                  FontSize="24"
-                  TextColor="{StaticResource BlancoSuave}"
-                  FontAttributes="Bold"
-                  HorizontalOptions="Start"
-                  VerticalOptions="Start"
-                  Margin="20"
-                  ZIndex="1" />
+                        FontSize="24"
+                        TextColor="{StaticResource BlancoSuave}"
+                        FontAttributes="Bold"
+                        HorizontalOptions="Start"
+                        VerticalOptions="Start"
+                        Margin="20"
+                        ZIndex="1" />
                         <Grid.GestureRecognizers>
                             <TapGestureRecognizer Command="{Binding IrPaginaClimaCommand}" />
                         </Grid.GestureRecognizers>
@@ -80,11 +80,11 @@
 
                 <!-- Boton Cotizaciones -->
                 <Border IsVisible="{Binding Preferencias.MostrarCotizaciones}"
-Padding="0"
-Margin="0"
-HeightRequest="200"
-HorizontalOptions="Fill"
-StrokeThickness="0">
+                Padding="0"
+                Margin="0"
+                HeightRequest="200"
+                HorizontalOptions="Fill"
+                StrokeThickness="0">
                     <Border.StrokeShape>
                         <RoundRectangle CornerRadius="30" />
                     </Border.StrokeShape>

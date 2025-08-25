@@ -2,57 +2,74 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="VozDelEsteMaui3.Vistas.Cotizaciones"
-             Title="Cotizaciones">
-   <ScrollView>
-      <VerticalStackLayout Padding="20" Spacing="16">
+             Title="">
 
-         <!-- Título -->
-         <Label Text="Cotización Actual"
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16" HorizontalOptions="Center">
+
+            <!-- Título -->
+            <Label Text="Cotización Actual"
                    FontSize="24"
                    FontAttributes="Bold"
                    HorizontalOptions="Center" />
 
-         <!-- Ventanas de cotización -->
-         <Border Stroke="LightGray" StrokeThickness="1" Padding="12" BackgroundColor="MidnightBlue">
-            <Border.StrokeShape>
-               <RoundRectangle CornerRadius="10" />
-            </Border.StrokeShape>
-            <FlexLayout Direction="Column">
-               <Label Text="Euro" FontAttributes="Bold" />
-               <Label Text="{Binding CotizacionActual.UyuEur, StringFormat='U$S {0:F2}'}" Grid.Column="1" />
-            </FlexLayout>
-         </Border>
+            <!-- Tarjetas en FlexLayout con Wrap -->
+            <FlexLayout Wrap="Wrap" Direction="Row" JustifyContent="Start" AlignItems="Start">
 
-         <Border Stroke="LightGray" StrokeThickness="1" Padding="12" BackgroundColor="DarkRed">
-            <Border.StrokeShape>
-               <RoundRectangle CornerRadius="10" />
-            </Border.StrokeShape>
-            <FlexLayout Direction="Column">
-               <Label Text="Dolar" FontAttributes="Bold" />
-               <Label Text="{Binding CotizacionActual.UyuUsd, StringFormat='U$S {0:F2}'}" Grid.Column="1" />
-            </FlexLayout>
-         </Border>
+                <!-- Euro -->
+                <Border StrokeThickness="0" Margin="8" WidthRequest="400" HeightRequest="260" StrokeShape="RoundRectangle 12">
+                    <Grid>
+                        <Image Source="eur.png" Aspect="AspectFill" />
+                        <BoxView BackgroundColor="#80000000" />
+                        <VerticalStackLayout Padding="12" VerticalOptions="Center">
+                            <Label Text="Euro" FontAttributes="Bold" FontSize="18" TextColor="White" HorizontalOptions="Center" />
+                            <Label Text="{Binding CotizacionActual.UyuEur, StringFormat='U$S {0:F2}'}"
+                                   FontSize="40" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center" VerticalOptions="End"/>
+                        </VerticalStackLayout>
+                    </Grid>
+                </Border>
 
-         <Border Stroke="LightGray" StrokeThickness="1" Padding="12" BackgroundColor="DeepSkyBlue">
-            <Border.StrokeShape>
-               <RoundRectangle CornerRadius="10" />
-            </Border.StrokeShape>
-            <FlexLayout Direction="Column">
-               <Label Text="Peso Argentino" FontAttributes="Bold" />
-               <Label Text="{Binding CotizacionActual.UyuArs, StringFormat='U$S {0:F2}'}" Grid.Column="1" />
-            </FlexLayout>
-         </Border>
+                <!-- Dólar -->
+                <Border StrokeThickness="0" Margin="8" WidthRequest="400" HeightRequest="260" StrokeShape="RoundRectangle 4">
+                    <Grid>
+                        <Image Source="usd.png" Aspect="AspectFill" />
+                        <BoxView BackgroundColor="#80000000" />
+                        <VerticalStackLayout Padding="12" VerticalOptions="Center">
+                            <Label Text="Dólar" FontAttributes="Bold" FontSize="16" TextColor="White" HorizontalOptions="Center" />
+                            <Label Text="{Binding CotizacionActual.UyuUsd, StringFormat='U$S {0:F2}'}"
+                                   FontSize="40" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Grid>
+                </Border>
 
-         <Border Stroke="LightGray" StrokeThickness="1" Padding="12" BackgroundColor="DarkGoldenrod">
-            <Border.StrokeShape>
-               <RoundRectangle CornerRadius="10" />
-            </Border.StrokeShape>
-            <FlexLayout Direction="Column">
-               <Label Text="Real" FontAttributes="Bold" />
-               <Label Text="{Binding CotizacionActual.UyuBrl, StringFormat='U$S {0:F2}'}" Grid.Column="1" />
-            </FlexLayout>
-         </Border>
+                <!-- Peso Argentino -->
+                <Border StrokeThickness="0" Margin="8" WidthRequest="400" HeightRequest="260" StrokeShape="RoundRectangle 12">
+                    <Grid>
+                        <Image Source="ars.png" Aspect="AspectFill" />
+                        <BoxView BackgroundColor="#80000000" />
+                        <VerticalStackLayout Padding="12" VerticalOptions="Center">
+                            <Label Text="Peso Argentino" FontAttributes="Bold" FontSize="16" TextColor="White" HorizontalOptions="Center" />
+                            <Label Text="{Binding CotizacionActual.UyuArs, StringFormat='U$S {0:F2}'}"
+                                   FontSize="40" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Grid>
+                </Border>
 
-      </VerticalStackLayout>
-   </ScrollView>
+                <!-- Real -->
+                <Border StrokeThickness="0" Margin="8" WidthRequest="400" HeightRequest="260" StrokeShape="RoundRectangle 12">
+                    <Grid>
+                        <Image Source="brl.png" Aspect="AspectFill" />
+                        <BoxView BackgroundColor="#80000000" />
+                        <VerticalStackLayout Padding="12" VerticalOptions="Center">
+                            <Label Text="Real" FontAttributes="Bold" FontSize="20" TextColor="White" HorizontalOptions="Center" />
+                            <Label Text="{Binding CotizacionActual.UyuBrl, StringFormat='U$S {0:F2}'}"
+                                   FontSize="40" FontAttributes="Bold" TextColor="White" HorizontalOptions="Center" />
+                        </VerticalStackLayout>
+                    </Grid>
+                </Border>
+
+            </FlexLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
 </ContentPage>

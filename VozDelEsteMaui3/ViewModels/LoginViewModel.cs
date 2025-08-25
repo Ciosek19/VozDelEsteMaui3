@@ -7,7 +7,7 @@ using VozDelEsteMaui3.Vistas;
 
 namespace VozDelEsteMaui3.ViewModels
 {
-    public class LoginViewModel
+    public partial class LoginViewModel : ObservableObject
     {
         private readonly ISesionServicio _sesionServicio;
         private readonly IServiceProvider _servicios;
@@ -15,6 +15,8 @@ namespace VozDelEsteMaui3.ViewModels
         public string Usuario { get; set; }
         public string Clave { get; set; }
 
+        [ObservableProperty]
+        private bool esMobil; 
         public ICommand LoginCommand { get; }
         public ICommand RegistroCommand { get; }
         public ICommand IngresarConHuellaCommand { get; }
@@ -30,6 +32,8 @@ namespace VozDelEsteMaui3.ViewModels
             RegistroCommand = new Command(async () => await RegistroUsuario());
 
             IngresarConHuellaCommand = new Command(async () => await AutenticarConHuellaAsync());
+
+            EsMobil = DeviceInfo.Platform != DevicePlatform.WinUI;
         }
         public async Task AutenticarConHuellaAsync()
         {

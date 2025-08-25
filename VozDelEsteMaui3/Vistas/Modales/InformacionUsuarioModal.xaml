@@ -6,40 +6,54 @@
              x:DataType="vm:MainPageViewModel"
              Title="InformacionUsuarioModal"
              BackgroundColor="#80000000"
-             NavigationPage.HasNavigationBar="False"
-             Padding="30">
-            
-        <Border
+             NavigationPage.HasNavigationBar="False">
+
+    <Border
          WidthRequest="300"
-         HeightRequest="500"
-            Background="{StaticResource BlancoSuave}"
+         HeightRequest="600"
             HorizontalOptions="Center"
-            Padding="10">
-            <VerticalStackLayout 
-         Spacing="10"
-         WidthRequest="250"
-                HorizontalOptions="Center"
-                VerticalOptions="Start">
-                <Image Source="{Binding UsuarioActual.FotoUrl}" HeightRequest="120" WidthRequest="120" Aspect="AspectFill" HorizontalOptions="Center"/>
+        VerticalOptions="Fill"
+        Padding="20"
+        StrokeShape="RoundRectangle 12">
+        <Grid RowDefinitions="auto,*,auto">
+            <Border Grid.Row="0"
+                StrokeShape="RoundRectangle 100" HorizontalOptions="Center" HeightRequest="120" WidthRequest="120" VerticalOptions="Start">
+                
+                <Image Source="{Binding UsuarioActual.FotoUrl}" Aspect="AspectFill"/>
+            </Border>
+            <Grid RowDefinitions="auto,auto,auto,auto,auto"
+                Grid.Row="1" VerticalOptions="Center" RowSpacing="25">
 
-         <Label Text="Alias" FontAttributes="Bold"/>
+                <StackLayout Grid.Row="0">
+         <Label Text="Alias" FontAttributes="Bold" />
          <Label Text="{Binding UsuarioActual.Alias}" />
-
+                </StackLayout>
+                    
+                <StackLayout Grid.Row="1">
          <Label Text="Nombre completo" FontAttributes="Bold"/>
          <Label Text="{Binding UsuarioActual.NombreCompleto}" />
+                </StackLayout>
 
+                <StackLayout Grid.Row="2">
          <Label Text="Dirección" FontAttributes="Bold"/>
          <Label Text="{Binding UsuarioActual.Direccion}" />
-
-         <Label Text="Teléfono" FontAttributes="Bold"/>
+                </StackLayout>
+                
+                <StackLayout Grid.Row="3">
+                <Label Text="Teléfono" FontAttributes="Bold"/>
          <Label Text="{Binding UsuarioActual.Telefono}" />
+                </StackLayout>
 
+                <StackLayout Grid.Row="4">
          <Label Text="Email" FontAttributes="Bold"/>
          <Label Text="{Binding UsuarioActual.Email}" />
+                </StackLayout>
+            </Grid>
 
-         <Button Text="Cerrar" Command="{Binding CerrarModalCommand}" />
+            <Button Grid.Row="2" VerticalOptions="End"  
+                Text="Cerrar" Command="{Binding CerrarModalCommand}" />
 
-      </VerticalStackLayout>
+      </Grid>
       </Border>
 
 </ContentPage>

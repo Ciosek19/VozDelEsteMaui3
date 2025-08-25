@@ -3,9 +3,9 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:maps="clr-namespace:Microsoft.Maui.Controls.Maps;assembly=Microsoft.Maui.Controls.Maps"
              x:Class="VozDelEsteMaui3.Vistas.AgregarPatrocinador"
-             Title="AgregarPatrocinador">
+             Title="">
     <ScrollView>
-        <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,auto,*,auto" RowSpacing="20" Padding="30">
+        <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,auto,*,auto" RowSpacing="20" Padding="30,10">
         <!-- Nombre -->
         <Label Text="Nombre del patrocinador" Grid.Row="0" />
         <Entry Text="{Binding Patrocinador.Nombre}" Grid.Row="1" />

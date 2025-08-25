@@ -94,6 +94,12 @@
 	  <MauiXaml Update="Vistas\Modales\AjustesUsuarioModal.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
+	  <MauiXaml Update="Vistas\Modales\DetalleNoticiaModal.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
+	  <MauiXaml Update="Vistas\Modales\DetallePeliculaModal.xaml">
+	    <Generator>MSBuild:Compile</Generator>
+	  </MauiXaml>
 	  <MauiXaml Update="Vistas\Modales\VerUbicacionPatrocinador.xaml">
 	    <Generator>MSBuild:Compile</Generator>
 	  </MauiXaml>
@@ -119,6 +125,7 @@
 
 	<ItemGroup>
 	  <Folder Include="Resources\Images\ClimaFondo\" />
+	  <Folder Include="Resources\Images\Cotizaciones\" />
 	  <Folder Include="Resources\Images\Patrocinadores\" />
 	</ItemGroup>
 

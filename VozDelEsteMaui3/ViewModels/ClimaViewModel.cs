@@ -21,7 +21,6 @@ namespace VozDelEsteMaui3.ViewModels
         public ClimaViewModel(OrquestadorClima orquestadorClima)
         {
             _orquestadorClima = orquestadorClima;
-
         }
 
         public async Task CargarDatosAsync()
