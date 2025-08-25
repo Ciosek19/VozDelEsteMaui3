@@ -10,7 +10,6 @@
 
     <Border WidthRequest="300"
             HeightRequest="350"
-            Background="{StaticResource BlancoSuave}"
             StrokeShape="RoundRectangle 12"
             HorizontalOptions="Center">
 
@@ -19,6 +18,7 @@
             <FlexLayout>
                 <CheckBox IsChecked="{Binding Preferencias.MostrarClima}" />
                 <Label Text="Mostrar clima"
+                       
                        VerticalTextAlignment="Center"
                        HorizontalTextAlignment="Center" />
             </FlexLayout>
@@ -26,6 +26,7 @@
             <FlexLayout>
                 <CheckBox IsChecked="{Binding Preferencias.MostrarCotizaciones}" />
                 <Label Text="Mostrar cotizaciones"
+                       
                        VerticalTextAlignment="Center"
                        HorizontalTextAlignment="Center" />
             </FlexLayout>
