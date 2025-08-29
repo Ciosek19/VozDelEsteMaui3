@@ -8,6 +8,7 @@ namespace VozDelEsteMaui3
         {
             InitializeComponent();
 
+            Routing.RegisterRoute(nameof(Login), typeof(Login));
             Routing.RegisterRoute(nameof(Clima), typeof(Clima));
             Routing.RegisterRoute(nameof(Cotizaciones), typeof(Cotizaciones));
             Routing.RegisterRoute(nameof(Noticias), typeof(Noticias));
